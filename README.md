@@ -2,6 +2,8 @@
 
 A passionate Software Engineering student from India, currently learning Web Development and Java programming.
 
+<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+
 📚 Currently learning HTML, CSS, JavaScript, Java, Git, and GitHub.
 
 🚀 Working on personal projects to improve my coding skills and build a strong portfolio.
